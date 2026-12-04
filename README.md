@@ -140,6 +140,13 @@ http://localhost:8080
 | Report by Ailment | GET | `/api/v1/patients/reports/ailment` |
 | Report by Doctor | GET | `/api/v1/patients/reports/doctor` |
 
+## 🌐 Live Demo
+
+**Deployed Application:** 
+[Hospital Management System](https://hospitalmanagementsystem-production-726c2ca1.up.railway.app/)
+
+**Platform:** Railway
+
 ## 📸 Screenshots
 
 ### 1. Home Page
