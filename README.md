@@ -151,7 +151,7 @@ http://localhost:8080
 
 ### 1. Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page](Screenshot 2026-12-03 145734.png)
 
 ### 2. Add Patient
 
