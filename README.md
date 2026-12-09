@@ -164,13 +164,9 @@ http://localhost:8080
 ### 4. Patient Reports
 ![Patient Reports](./Patient%20Reports.png)
 
-## 🌐 Live Demo
 
-**Deployment Link:** YOUR_RENDER_URL
 
-## 🌐 Live Demo
 
-**Deployment Link:** YOUR_RENDER_URL
 
 ## 👩‍💻 Author Details
 
