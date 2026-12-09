@@ -153,19 +153,16 @@ http://localhost:8080
 
 ![Home Page](Screenshot 2026-12-03 145734.png)
 
-### 2. Add Patient
 
-![Add Patient](screenshots/add-patient.png)
-
-### 3. Patient Records
+### 2. Patient Records
 
 ![Patient Records](screenshots/patient-records.png)
 
-### 4. Patient Details
+### 3. Patient Details
 
 ![Patient Details](screenshots/patient-details.png)
 
-### 5. Patient Reports
+### 4. Patient Reports
 
 ![Patient Reports](screenshots/patient-reports.png)
 
