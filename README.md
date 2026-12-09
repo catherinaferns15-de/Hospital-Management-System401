@@ -149,22 +149,24 @@ http://localhost:8080
 
 ## 📸 Screenshots
 
+
+## 📸 Screenshots
+
 ### 1. Home Page
-
-![Home Page](Screenshot 2026-12-03 145734.png)
-
+![Home Page](./Home%20Page.png)
 
 ### 2. Patient Records
-
-![Patient Records](screenshots/patient-records.png)
+![Patient Records](./Patient%20Records.png)
 
 ### 3. Patient Details
-
-![Patient Details](screenshots/patient-details.png)
+![Patient Details](./Patient%20Details.png)
 
 ### 4. Patient Reports
+![Patient Reports](./Patient%20Reports.png)
 
-![Patient Reports](screenshots/patient-reports.png)
+## 🌐 Live Demo
+
+**Deployment Link:** YOUR_RENDER_URL
 
 ## 🌐 Live Demo
 
